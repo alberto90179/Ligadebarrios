@@ -28,20 +28,20 @@ document.addEventListener("DOMContentLoaded", () => {
     const parametros = new URLSearchParams(window.location.search);
     const equipoId = parseInt(parametros.get('id'));
 
-    const equipos = [
+     const equipos = [
         { id: 1,    nombre: "7 Mares",                  logo: "assets/logos/7_Mares.png",               pj: 12, g: 6, e: 1, p: 5,  pts: 20,     gf: 39, gc: 21, pe: 1, dg: "+18" },
         { id: 9,    nombre: "Carnicería Villalobos",    logo: "assets/logos/villalobos.png",            pj: 12, g: 4, e: 5, p: 3,  pts: 20,     gf: 25, gc: 23, pe: 3, dg: "+2"  },
         { id: 12,   nombre: "Chuper Amigos",            logo: "assets/logos/chuperamigos.png",          pj: 12, g: 5, e: 1, p: 6,  pts: 16,     gf: 30, gc: 31, pe: 0, dg: "-1" },
-        { id: 4,    nombre: "Cruz Azul Mezquitán",      logo: "assets/logos/Cruz_Azul_mezquitan.png",   pj: 11, g: 7, e: 1, p: 3,  pts: 23,     gf: 27, gc: 20, pe: 1, dg: "+7"},
-        { id: 6,    nombre: "Diablos Gordos",           logo: "assets/logos/Diablos_Gordos.png",        pj: 12, g: 8, e: 2, p: 2,  pts: 27,     gf: 37, gc: 20, pe: 1, dg: "+12" },
-        { id: 0,    nombre: "Furia Roja",               logo: "assets/logos/Furia_Roja.png",            pj: 12, g: 5, e: 1, p: 6,  pts: 16,     gf: 28, gc: 28, pe: 0, dg: "-" },
-        { id: 10,   nombre: "Gordos Belicones",         logo: "assets/logos/belicones.png",             pj: 11, g: 5, e: 2, p: 4,  pts: 17,     gf: 37, gc: 25, pe: 0, dg: "+12" },
+        { id: 4,    nombre: "Cruz Azul Mezquitán",      logo: "assets/logos/Cruz_Azul_mezquitan.png",   pj: 12, g: 8, e: 1, p: 3,  pts: 26,     gf: 30, gc: 21, pe: 1, dg: "+9"},
+        { id: 6,    nombre: "Diablos Gordos",           logo: "assets/logos/Diablos_Gordos.png",        pj: 13, g: 8, e: 2, p: 3,  pts: 27,     gf: 38, gc: 23, pe: 1, dg: "+15" },
+        { id: 0,    nombre: "Furia Roja",               logo: "assets/logos/Furia_Roja.png",            pj: 12, g: 5, e: 1, p: 6,  pts: 16,     gf: 28, gc: 28, pe: 0, dg: "0" },
+        { id: 10,   nombre: "Gordos Belicones",         logo: "assets/logos/belicones.png",             pj: 12, g: 6, e: 2, p: 4,  pts: 20,     gf: 40, gc: 27, pe: 0, dg: "+13" },
         { id: 13,   nombre: "Jalisco FC",               logo: "assets/logos/jalisco_FC.png",            pj: 13, g: 0, e: 0, p: 13, pts: 0,      gf: 0,  gc: 65, pe: 0, dg: "-65"},
         { id: 11,   nombre: "JR Transmisiones",         logo: "assets/logos/JR Transmisiones.png",      pj: 12, g: 7, e: 2, p: 3,  pts: 24,     gf: 36, gc: 20, pe: 1, dg: "+16" },
         { id: 5,    nombre: "Pansa Brava",              logo: "assets/logos/Pansa_Brava.png",           pj: 12, g: 9, e: 1, p: 2,  pts: 28,     gf: 39, gc: 17, pe: 0, dg: "+22"},
-        { id: 7,    nombre: "Rayados FC",               logo: "assets/logos/Rayados.png",               pj: 11, g: 3, e: 1, p: 7,  pts: 10,     gf: 22, gc: 38, pe: 0, dg: "-16"},
-        { id: 3,    nombre: "Robles FC",                logo: "assets/logos/Robles.png",                pj: 11, g: 3, e: 3, p: 5,  pts: 13,     gf: 23, gc: 25, pe: 1, dg: "-2" },
-        { id: 2,    nombre: "Titanes L.A.",             logo: "assets/logos/Titanes.png",               pj: 11, g: 3, e: 3, p: 5,  pts: 14,     gf: 18, gc: 18, pe: 2, dg: "-" },
+        { id: 7,    nombre: "Rayados FC",               logo: "assets/logos/Rayados.png",               pj: 12, g: 3, e: 2, p: 7,  pts: 12,     gf: 24, gc: 40, pe: 1, dg: "-16"},
+        { id: 3,    nombre: "Robles FC",                logo: "assets/logos/Robles.png",                pj: 12, g: 3, e: 3, p: 6,  pts: 13,     gf: 25, gc: 28, pe: 1, dg: "-3" },
+        { id: 2,    nombre: "Titanes L.A.",             logo: "assets/logos/Titanes.png",               pj: 12, g: 3, e: 4, p: 5,  pts: 15,     gf: 20, gc: 20, pe: 2, dg: "0" },
         { id: 8,    nombre: "Tortilleros FC",           logo: "assets/logos/Tortilleros.png",           pj: 12, g: 4, e: 1, p: 7,  pts: 14,     gf: 18, gc: 28, pe: 1, dg: "-10" }
     ];
 
@@ -166,7 +166,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 { j: "J9", fecha: "Mar 10/Nov/2026", hora: "21:10 Hrs", local: "assets/logos/chuperamigos.png",         res: "0 (1) - (2) 0",   visita: "assets/logos/Titanes.png" },
                 { j: "J10",fecha: "Lun 16/Nov/2026", hora: "20:10 Hrs", local: "assets/logos/belicones.png",            res: "5 - 0",           visita: "assets/logos/Titanes.png" },
                 { j: "J11",fecha: "Mar 24/Nov/2026", hora: "22:10 Hrs", local: "assets/logos/Titanes.png",              res: "3 - 1",           visita: "assets/logos/Tortilleros.png" },
-                { j: "J12",fecha: "Mar 01/Dic/2026", hora: "21:10 Hrs", local: "assets/logos/Rayados.png",              res: "VS",              visita: "assets/logos/Titanes.png" },
+                { j: "J12",fecha: "Mar 01/Dic/2026", hora: "21:10 Hrs", local: "assets/logos/Rayados.png",              res: "2(4) - (3) 2",    visita: "assets/logos/Titanes.png" },
                 { j: "J13",fecha: "Mar 08/Dic/2026", hora: "21:10 Hrs", local: "assets/logos/Titanes.png",              res: "VS ",             visita: "assets/logos/JR Transmisiones.png" }
             ]
         },
@@ -203,7 +203,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 { j: "J9", fecha: "Lun 09/Nov/2026", hora: "22:10 Hrs", local: "assets/logos/7_Mares.png",              res: "5 - 0 ",          visita: "assets/logos/Robles.png" },
                 { j: "J10",fecha: "Mar 17/Nov/2026", hora: "22:10 Hrs", local: "assets/logos/Robles.png",               res: "1 (5) - (6) 1",   visita: "assets/logos/villalobos.png" },
                 { j: "J11",fecha: "Mar 24/Nov/2026", hora: "21:10 Hrs", local: "assets/logos/chuperamigos.png",         res: "5 - 4",           visita: "assets/logos/Robles.png" },
-                { j: "J12",fecha: "Mar 01/Dic/2026", hora: "22:10 Hrs", local: "assets/logos/Robles.png",               res: "VS ",             visita: "assets/logos/belicones.png" },
+                { j: "J12",fecha: "Mar 01/Dic/2026", hora: "22:10 Hrs", local: "assets/logos/Robles.png",               res: "2 - 3",           visita: "assets/logos/belicones.png" },
                 { j: "J13",fecha: "Lun 07/Dic/2026", hora: "20:10 Hrs", local: "assets/logos/Tortilleros.png",          res: "VS ",             visita: "assets/logos/Robles.png" }
             ]
         },
@@ -241,7 +241,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 { j: "J9",  fecha:   "Lun 09/Nov/2026", hora: "21:10 Hrs", local: "assets/logos/Cruz_Azul_mezquitan.png",          res: "2 - 4",           visita: "assets/logos/Furia_Roja.png" },
                 { j: "J10", fecha:   "Lun 16/Nov/2026", hora: "21:10 Hrs", local: "assets/logos/JR Transmisiones.png",             res: "0 - 1",           visita: "assets/logos/Cruz_Azul_mezquitan.png" },
                 { j: "J11", fecha:   "Lun 23/Nov/2026", hora: "20:10 Hrs", local: "assets/logos/Cruz_Azul_mezquitan.png",          res: "1 - 4",           visita: "assets/logos/7_Mares.png" },
-                { j: "J12", fecha:   "Mar 01/Dic/2026", hora: "20:10 Hrs", local: "assets/logos/Diablos_Gordos.png",               res: "VS",              visita: "assets/logos/Cruz_Azul_mezquitan.png" },
+                { j: "J12", fecha:   "Mar 01/Dic/2026", hora: "20:10 Hrs", local: "assets/logos/Diablos_Gordos.png",               res: "1 - 3",           visita: "assets/logos/Cruz_Azul_mezquitan.png" },
                 { j: "J13", fecha:   "Mar 08/Dic/2026", hora: "21:10 Hrs", local: "assets/logos/Cruz_Azul_mezquitan.png",          res: "VS ",             visita: "assets/logos/villalobos.png" }
             ]
         },
@@ -317,7 +317,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 { j: "J9",  fecha: "Mar 10/Nov/2026", hora: "22:10 Hrs", local: "assets/logos/Diablos_Gordos.png",   res: "4 -0 ",           visita: "assets/logos/Tortilleros.png" },
                 { j: "J10", fecha: "Mar 17/Nov/2026", hora: "20:10 Hrs", local: "assets/logos/Rayados.png",          res: "2 - 5",           visita: "assets/logos/Diablos_Gordos.png" },
                 { j: "J11", fecha: "Lun 23/Nov/2026", hora: "22:10 Hrs", local: "assets/logos/Diablos_Gordos.png",   res: "4 - 2",           visita: "assets/logos/JR Transmisiones.png" },
-                { j: "J12", fecha: "Mar 01/Dic/2026", hora: "20:10 Hrs", local: "assets/logos/Diablos_Gordos.png",   res: "VS",              visita: "assets/logos/Cruz_Azul_mezquitan.png" },
+                { j: "J12", fecha: "Mar 01/Dic/2026", hora: "20:10 Hrs", local: "assets/logos/Diablos_Gordos.png",   res: "1 - 3",              visita: "assets/logos/Cruz_Azul_mezquitan.png" },
                 { j: "J13", fecha: "Lun 07/Dic/2026", hora: "23:10 Hrs", local: "assets/logos/Diablos_Gordos.png",   res: "5 - 0",           visita: "assets/logos/jalisco_FC.png" }
             ]
         },  
@@ -351,7 +351,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 { j: "J9",  fecha: "Lun 09/Nov/2026", hora: "20:10 Hrs", local: "assets/logos/JR Transmisiones.png", res: "5 -0",            visita: "assets/logos/Rayados.png" },
                 { j: "J10", fecha: "Mar 17/Nov/2026", hora: "20:10 Hrs", local: "assets/logos/Rayados.png",          res: "2 - 5",           visita: "assets/logos/Diablos_Gordos.png" },
                 { j: "J11", fecha: "Lun 23/Nov/2026", hora: "23:10 Hrs", local: "assets/logos/Rayados.png",          res: "5 - 0",           visita: "assets/logos/jalisco_FC.png" },
-                { j: "J12", fecha: "Mar 01/Dic/2026", hora: "21:10 Hrs", local: "assets/logos/Rayados.png",          res: "VS",              visita: "assets/logos/Titanes.png" },
+                { j: "J12",fecha: "Mar 01/Dic/2026", hora: "21:10 Hrs", local: "assets/logos/Rayados.png",           res: "2(4) - (3) 2",    visita: "assets/logos/Titanes.png" },
                 { j: "J13",fecha: "Mar 08/Dic/2026", hora: "22:10 Hrs", local: "assets/logos/Pansa_Brava.png",       res: "VS ",             visita: "assets/logos/Rayados.png" }
             ]
         },
@@ -464,7 +464,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 { j: "J9",  fecha: "Lun 09/Nov/2026", hora: "23:10 Hrs", local: "assets/logos/belicones.png",               res: "5 - 0",           visita: "assets/logos/jalisco_FC.png" },
                 { j: "J10", fecha: "Lun 16/Nov/2026", hora: "20:10 Hrs", local: "assets/logos/belicones.png",               res: "5 - 0 ",          visita: "assets/logos/Titanes.png" },
                 { j: "J11", fecha: "Lun 23/Nov/2026", hora: "21:10 Hrs", local: "assets/logos/belicones.png",               res: "2  -4",             visita: "assets/logos/Pansa_Brava.png" },
-                { j: "J12", fecha: "Mar 01/Dic/2026", hora: "22:10 Hrs", local: "assets/logos/Robles.png",                  res: "VS ",             visita: "assets/logos/belicones.png" },
+                { j: "J12", fecha: "Mar 01/Dic/2026", hora: "22:10 Hrs", local: "assets/logos/Robles.png",                  res: "2 - 3",             visita: "assets/logos/belicones.png" },
                 { j: "J13", fecha: "Lun 07/Dic/2026", hora: "22:10 Hrs", local: "assets/logos/belicones.png",               res: "VS ",             visita: "assets/logos/Furia_Roja.png" }
             ]
         },
@@ -501,7 +501,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 { j: "J9",  fecha: "Lun 09/Nov/2026", hora: "20:10 Hrs", local: "assets/logos/JR Transmisiones.png", res: "5- 0",            visita: "assets/logos/Rayados.png" },
                 { j: "J10", fecha: "Lun 16/Nov/2026", hora: "21:10 Hrs", local: "assets/logos/JR Transmisiones.png", res: "0 - 1",           visita: "assets/logos/Cruz_Azul_mezquitan.png" },
                 { j: "J11", fecha: "Lun 23/Nov/2026", hora: "22:10 Hrs", local: "assets/logos/Diablos_Gordos.png",   res: "4 - 2",           visita: "assets/logos/JR Transmisiones.png" },
-                { j: "J12", fecha: "Lun 30/Nov/2026", hora: "23:10 Hrs", local: "assets/logos/jalisco_FC.png",       res: "VS",              visita: "assets/logos/JR Transmisiones.png" },
+                { j: "J12", fecha: "Lun 30/Nov/2026", hora: "23:10 Hrs", local: "assets/logos/jalisco_FC.png",       res: "0 - 5",           visita: "assets/logos/JR Transmisiones.png" },
                 { j: "J13",fecha: "Mar 08/Dic/2026", hora: "21:10 Hrs", local: "assets/logos/Titanes.png",           res: "VS ",             visita: "assets/logos/JR Transmisiones.png"}
             ]
         },
