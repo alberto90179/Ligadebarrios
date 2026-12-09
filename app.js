@@ -33,18 +33,18 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
       const equipos = [
         { id: 1,    nombre: "7 Mares",                  logo: "assets/logos/7_Mares.png",               pj: 13, g: 7, e: 1, p: 5,  pts: 23,     gf: 41, gc: 22, pe: 1, dg: "+19" },
-        { id: 9,    nombre: "Carnicería Villalobos",    logo: "assets/logos/villalobos.png",            pj: 12, g: 4, e: 5, p: 3,  pts: 20,     gf: 25, gc: 23, pe: 3, dg: "+2"  },
+        { id: 9,    nombre: "Carnicería Villalobos",    logo: "assets/logos/villalobos.png",            pj: 13, g: 4, e: 6, p: 3,  pts: 21,     gf: 28, gc: 26, pe: 3, dg: "+2"  },
         { id: 12,   nombre: "Chuper Amigos",            logo: "assets/logos/chuperamigos.png",          pj: 13, g: 5, e: 1, p: 7,  pts: 16,     gf: 31, gc: 33, pe: 0, dg: "-2" },
-        { id: 4,    nombre: "Cruz Azul Mezquitán",      logo: "assets/logos/Cruz_Azul_mezquitan.png",   pj: 12, g: 8, e: 1, p: 3,  pts: 26,     gf: 30, gc: 21, pe: 1, dg: "+9"},
+        { id: 4,    nombre: "Cruz Azul Mezquitán",      logo: "assets/logos/Cruz_Azul_mezquitan.png",   pj: 13, g: 8, e: 2, p: 3,  pts: 28,     gf: 33, gc: 24, pe: 2, dg: "+9"},
         { id: 6,    nombre: "Diablos Gordos",           logo: "assets/logos/Diablos_Gordos.png",        pj: 13, g: 8, e: 2, p: 3,  pts: 27,     gf: 38, gc: 23, pe: 1, dg: "+15" },
         { id: 0,    nombre: "Furia Roja",               logo: "assets/logos/Furia_Roja.png",            pj: 13, g: 6, e: 1, p: 6,  pts: 19,     gf: 32, gc: 29, pe: 0, dg: "+3" },
         { id: 10,   nombre: "Gordos Belicones",         logo: "assets/logos/belicones.png",             pj: 13, g: 6, e: 2, p: 5,  pts: 20,     gf: 41, gc: 31, pe: 0, dg: "+10" },
         { id: 13,   nombre: "Jalisco FC",               logo: "assets/logos/jalisco_FC.png",            pj: 13, g: 0, e: 0, p: 13, pts: 0,      gf: 0,  gc: 65, pe: 0, dg: "-65"},
-        { id: 11,   nombre: "JR Transmisiones",         logo: "assets/logos/JR Transmisiones.png",      pj: 12, g: 7, e: 2, p: 3,  pts: 24,     gf: 36, gc: 20, pe: 1, dg: "+16" },
-        { id: 5,    nombre: "Pansa Brava",              logo: "assets/logos/Pansa_Brava.png",           pj: 12, g: 9, e: 1, p: 2,  pts: 28,     gf: 39, gc: 17, pe: 0, dg: "+22"},
-        { id: 7,    nombre: "Rayados FC",               logo: "assets/logos/Rayados.png",               pj: 12, g: 3, e: 2, p: 7,  pts: 12,     gf: 24, gc: 40, pe: 1, dg: "-16"},
+        { id: 11,   nombre: "JR Transmisiones",         logo: "assets/logos/JR Transmisiones.png",      pj: 13, g: 8, e: 2, p: 3,  pts: 27,     gf: 40, gc: 20, pe: 1, dg: "+20" },
+        { id: 5,    nombre: "Pansa Brava",              logo: "assets/logos/Pansa_Brava.png",           pj: 13, g: 10,e: 1, p: 2,  pts: 31,     gf: 44, gc: 17, pe: 0, dg: "+27"},
+        { id: 7,    nombre: "Rayados FC",               logo: "assets/logos/Rayados.png",               pj: 13, g: 3, e: 2, p: 8,  pts: 12,     gf: 24, gc: 45, pe: 1, dg: "-21"},
         { id: 3,    nombre: "Robles FC",                logo: "assets/logos/Robles.png",                pj: 13, g: 4, e: 3, p: 6,  pts: 16,     gf: 28, gc: 30, pe: 1, dg: "-2" },
-        { id: 2,    nombre: "Titanes L.A.",             logo: "assets/logos/Titanes.png",               pj: 12, g: 3, e: 4, p: 5,  pts: 15,     gf: 20, gc: 20, pe: 2, dg: "0" },
+        { id: 2,    nombre: "Titanes L.A.",             logo: "assets/logos/Titanes.png",               pj: 13, g: 3, e: 4, p: 6,  pts: 15,     gf: 20, gc: 24, pe: 2, dg: "'4" },
         { id: 8,    nombre: "Tortilleros FC",           logo: "assets/logos/Tortilleros.png",           pj: 13, g: 4, e: 1, p: 8,  pts: 14,     gf: 20, gc: 31, pe: 1, dg: "-11" }
     ];
 
